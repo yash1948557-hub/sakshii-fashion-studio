@@ -6,6 +6,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { CartDrawer } from "@/components/CartDrawer";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -42,6 +43,7 @@ export default function RootLayout({
           <CartDrawer />
           <FloatingWhatsApp />
         </StoreProvider>
+        <SpeedInsights />
       </body>
     </html>
   );
